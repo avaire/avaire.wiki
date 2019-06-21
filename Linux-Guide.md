@@ -31,7 +31,7 @@
 <a name="prerequisites"></a>
 ## Prerequisites
 
-> {tip} This guide assumes you already have a basic understanding of Linux based systems and programs like **vim** for editing files in the command line, since the whole guide will be taking place in the command line.
+> This guide assumes you already have a basic understanding of Linux based systems and programs like **vim** for editing files in the command line, since the whole guide will be taking place in the command line.
 
 <a name="server"></a>
 #### Linux Server
@@ -67,7 +67,7 @@ Then pick a version you'd like to use, and install it with.
 
     sdk install java <version>
 
-> {tip} If you already have Java installed using the OpenJDK, you can uninstall that first by using.
+> If you already have Java installed using the OpenJDK, you can uninstall that first by using.
 ```
 apt remove java*
 apt autoremove
@@ -100,7 +100,7 @@ If the command is not found you can install git by running
 <a name="install-mysql"></a>
 ## Installing MySQL
 
-> {tip} Ava also supports SQLite, if you want to use the flatfile SQLite database instead, you can skip this step and just tell Ava to use SQLite in the config instead.
+> Ava also supports SQLite, if you want to use the flatfile SQLite database instead, you can skip this step and just tell Ava to use SQLite in the config instead.
 
 We'll need to setup a database that Ava can use. Ava requires a database to store things like custom playlists, aliases, channel and server data, and a lot of other things.
 
@@ -168,7 +168,7 @@ You can now open the new `config.yml` file in vim, where you'll need to put your
  2. Your application should now have been created, next click on the **Create a Bot User** button, this will convert the application to a bot user application.
  3. Now that you have a user bot application you can get your bot token under the **App Bot User** section.
 
-> {tip} If you want other people to be able to invite the bot you must check the **Public Bot** options under your **App Bot User** application settings, if you don't do that you will be the only one that can invite the bot to servers.
+> If you want other people to be able to invite the bot you must check the **Public Bot** options under your **App Bot User** application settings, if you don't do that you will be the only one that can invite the bot to servers.
 
 On your bot application dashboard you'll also be able to find your bot client id, we'll need that later to invite the bot so keep onto it.
 Now that you're done with that, it's time to fill out the database information, optionally lavalink access, and the client ID's of your bot administrators.
@@ -186,7 +186,7 @@ To start the bot, simply just run the jar file again after editing it with your 
 
 If the bot runs without any errors, you have had success so far!
 
-> {tip} It is recommend that you run the bot in a separate process to prevent the bot from disconnecting when you disconnect from the machine, screens works pretty well for this.
+> It is recommend that you run the bot in a separate process to prevent the bot from disconnecting when you disconnect from the machine, screens works pretty well for this.
 
 Now you'll need to invite your bot to your server so you can actually use it, take your bots client id from earlier and pop it into a URL like this without the less than and greater than symbols.
 
