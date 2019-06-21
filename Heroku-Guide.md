@@ -17,12 +17,12 @@
 
 <a name="hosting-from-source"></a>
 ## Hosting from source
-> {tip} When you choose to host from source, it's recommended to get a GitHub account, as you can use this to fork the repo and keep AvaIre up to date more easily. 
+> When you choose to host from source, it's recommended to get a GitHub account, as you can use this to fork the repo and keep AvaIre up to date more easily. 
 
 <a name="hosting-from-source-prerequisites"></a>
 ### Prerequisites
 
-> {tip} This guide assumes you already have a basic understanding of how Heroku works, how to fill in the config.yml file/environment variables and that you have a Heroku account.
+> This guide assumes you already have a basic understanding of how Heroku works, how to fill in the config.yml file/environment variables and that you have a Heroku account.
 >
 > It's however not required to have a credit card linked to it, but it's recommended so you have enough hours to keep AvaIre working throughout the month.
 
@@ -51,7 +51,7 @@ To make sure everything is still working, click on **Deploy Branch**, to start d
 
 <a name="hosting-from-source-avaire-deploy"></a>
 #### Updating with Heroku
-> {tip} This part assumes you have a GitHub account, as well as a _working_ AvaIre hosted on Heroku.
+> This part assumes you have a GitHub account, as well as a _working_ AvaIre hosted on Heroku.
 
 Once deployment is successful, you need to create a [personal access token](https://github.com/settings/tokens) with public_repo permissions so Heroku can automatically update your repo. Once you create your personal access token, copy it to the GITHUB_SECRET_TOKEN variable in your Heroku app settings.
 
@@ -63,7 +63,7 @@ Add a new job, and set the command to `./update.sh`. You can change the other se
 
 <a name="hosting-from-source-avaire-deploy-pull"></a>
 #### Updating with Pull App
-> {tip} This part assumes you have a GitHub account, as well as a _working_ AvaIre hosted on Heroku. This option is recommended if you want to manually review changes before updating.
+> This part assumes you have a GitHub account, as well as a _working_ AvaIre hosted on Heroku. This option is recommended if you want to manually review changes before updating.
 
 Once deployment is successful, install the [Pull App](https://github.com/apps/pull) and login with GitHub.
 
@@ -93,7 +93,7 @@ If you want to turn off Watchdog, click on **Resources**, followed by clicking o
 
 <a name="hosting-from-source-watchdog-deploy"></a>
 #### Deploy method
-> {tip} This part assumes you have a GitHub account, as well as a _working_ AvaIre hosted on Heroku.
+> This part assumes you have a GitHub account, as well as a _working_ AvaIre hosted on Heroku.
 
 To keep Watchdog up-to-date, after following the above method, go to [Watchdog's main repo](https://github.com/avaire/watchdog) and click on **Fork**.
 
@@ -121,7 +121,7 @@ If you changed some files in your fork, it's possible that you will have a merge
 <a name="hosting-from-a-jar-prerequisites"></a>
 ### Prerequisites
 
-> {tip} This guide assumes you already have a basic understanding of how Heroku works, and how to fill in the config.yml file/environment variables.
+> This guide assumes you already have a basic understanding of how Heroku works, and how to fill in the config.yml file/environment variables.
 >
 > It's also required that you have a Heroku account.
 > 
@@ -133,7 +133,7 @@ If you changed some files in your fork, it's possible that you will have a merge
  * [Git](https://git-scm.com/downloads)
  * [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
 
-> {tip} Make sure to [set a username in git](https://help.github.com/articles/setting-your-username-in-git/), as well as to login [into the Heroku CLI tool](https://devcenter.heroku.com/articles/heroku-cli#getting-started).
+> Make sure to [set a username in git](https://help.github.com/articles/setting-your-username-in-git/), as well as to login [into the Heroku CLI tool](https://devcenter.heroku.com/articles/heroku-cli#getting-started).
 
 <a name="hosting-from-a-jar-avaire"></a>
 ### AvaIre
