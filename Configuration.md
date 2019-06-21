@@ -56,7 +56,7 @@ This is your Discord application client id,if you don't have a Discord applicati
 This is your Discord application token, if you don't have a Discord application, check the link above and follow the short guide to create one, once you have it, replace the text between the quotes with your token.
 The bot token is the bot application token, if you don't already have a bot token you can create by following these steps.
 
-> {tip} If you want other people to be able to invite the bot you must check the **Public Bot** options under your **App Bot User** application settings, if you don't do that you will be the only one that can invite the bot to servers.
+> If you want other people to be able to invite the bot you must check the **Public Bot** options under your **App Bot User** application settings, if you don't do that you will be the only one that can invite the bot to servers.
 
 #### OAuth
 
