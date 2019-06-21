@@ -47,7 +47,7 @@
 <a name="install-requirements"></a>
 ## Installing Requirements
 
-> {tip} A number of steps require administrative access to finish installing both Git and Java correctly, because of this it is recommended that you're logged in as an administrator to not have to type the admin password a whole bunch of times.
+> A number of steps require administrative access to finish installing both Git and Java correctly, because of this it is recommended that you're logged in as an administrator to not have to type the admin password a whole bunch of times.
 
 <a name="install-java"></a>
 ### Installing Java & Gradle
@@ -67,7 +67,7 @@ While running the cutting edge version of Ava it is recommended that you install
 
 If you don't already have git installed you can get started by going to the [git-scm download page](https://git-scm.com/downloads) and download the Windows installer.
 
- > {tip} **Note:** The installation process for git is very particular, if you don't install it like described below you'll most likely run into issues down the road.
+ > **Note:** The installation process for git is very particular, if you don't install it like described below you'll most likely run into issues down the road.
 
 Once downloaded, run the installer, read the license and continue, you can leave the component selection with its default settings, jue make sure that the **Windows Explorer Intergration** is ticked off.
 
@@ -123,7 +123,7 @@ Now that the database is in order you'll need to put your Discord Bot Applicatio
  2. Your application should now have been created, next click on the **Create a Bot User** button, this will convert the application to a bot user application.
  3. Now that you have a user bot application you can get your bot token under the **App Bot User** section.
 
-> {tip} If you want other people to be able to invite the bot you must check the **Public Bot** options under your **App Bot User** application settings, if you don't do that you will be the only one that can invite the bot to servers.
+> If you want other people to be able to invite the bot you must check the **Public Bot** options under your **App Bot User** application settings, if you don't do that you will be the only one that can invite the bot to servers.
 
 On your bot application dashboard you'll also be able to find your bot client id, we'll need that later to invite the bot so keep onto it.
 
@@ -140,7 +140,7 @@ To start the bot, simply just run the jar file again after editing it with your 
 
 If the bot runs without any errors, you have had success so far!
 
-> {tip} Windows may start the Java VM without UTF-8 encoding(Which can cause some language files to send messages with missing characters), or/and doesn't parse colors correctly(Which can make the console almost un-readable), you can fix this by using the `-Dfile.encoding=UTF-8` and `--no-colors` flag respectively:<br>```java -Dfile.encoding=UTF-8 -jar AvaIre.jar --no-colors```
+> Windows may start the Java VM without UTF-8 encoding(Which can cause some language files to send messages with missing characters), or/and doesn't parse colors correctly(Which can make the console almost un-readable), you can fix this by using the `-Dfile.encoding=UTF-8` and `--no-colors` flag respectively:<br>```java -Dfile.encoding=UTF-8 -jar AvaIre.jar --no-colors```
 
 Now you'll need to invite your bot to your server so you can actually use it, take your bots client id from earlier and pop it into a URL like this without the less than and greater than symbols.
 
@@ -190,8 +190,6 @@ All system commands uses a semicolon(;) as their prefix by default.
 
 Add, Remove, and list users and servers on the blacklist.
 
-
-
 #### Usage
 
     ;blacklist list
@@ -213,8 +211,6 @@ Add, Remove, and list users and servers on the blacklist.
 
 Displays information about the current state of the bot, this command can be pretty heavy to run since a lot of calculations are being run to get some of the information.
 
-
-
 #### Usage
 
     ;statistics
@@ -225,8 +221,6 @@ Displays information about the current state of the bot, this command can be pre
 ### Debug Mode Command
 
 Toggles debug mode on/off during runtime, this will enable passing the context between rest actions to give a better debug result, and to make debugging with Sentry more information.
-
-
 
 #### Usage
 
@@ -242,8 +236,6 @@ Toggles debug mode on/off during runtime, this will enable passing the context b
 ### Eval Command
 
 Evaluates and executes code.
-
-
 
 #### Usage
 
@@ -264,8 +256,6 @@ Evaluates and executes code.
 
 Responses to a feedback message with the given ID, the channel the original feedback message was sent in will be used for the feedback, along with the message +  the response and author information.
 
-
-
 #### Usage
 
     ;feedback <id> <message>
@@ -279,8 +269,6 @@ Responses to a feedback message with the given ID, the channel the original feed
 ### Force Leave Server Command
 
 Force leaves a server with the given ID.
-
-
 
 #### Usage
 
@@ -296,20 +284,15 @@ Force leaves a server with the given ID.
 
 Creates a JSON map containing detailed information about each command and stores it in a `commandMap.json` file.
 
-
-
 #### Usage
 
     ;jsoncmdmap
     -  Generates the command map and stores it in a file.
 
-
 <a name="PartnerCommand"></a>
 ### Partner Command
 
 Allows a bot admin to change the partnership a server has with the bot, servers who are partnered with the bot has less restrictions and more command slots(Like aliases, self-assignable roles, level roles, playlists, etc), if only the server ID is given the current partnership status will be displayed for the server with the given ID instead. 
-
-
 
 #### Usage
 
@@ -330,8 +313,6 @@ Allows a bot admin to change the partnership a server has with the bot, servers 
 
 Can be used to list installed plugins, as well as available plugins that are officially recognized by the AvaIre development team, you can also display more information about a specific plugin by name.
 
-
-
 #### Usage
 
     ;plugins show <plugin>
@@ -341,23 +322,16 @@ Can be used to list installed plugins, as well as available plugins that are off
     ;plugins list <available|a> [page]
     -  Lists available plugins.
 
-
 <a name="ReloadCommand"></a>
 ### Reload Configuration Command
 
 Reloads the main configuration, and all the configs for loaded plugins.
-
-
-
-
 
 <a name="RestartCommand"></a>
 ### Restart Command
 
 Schedule a time the bot should be automatically-restarted, the bot will shutdown, then start back up again.
 This requires [avaire/watchdog](https://github.com/avaire/watchdog) to work, or that the `--internal-restart` flag was used when starting the bot, without it the bot will just shutdown.
-
-
 
 #### Usage
 
@@ -374,8 +348,6 @@ This requires [avaire/watchdog](https://github.com/avaire/watchdog) to work, or 
 
 Runs the given SQL query and returns the result.
 
-
-
 #### Usage
 
     ;sql <query>
@@ -389,8 +361,6 @@ Runs the given SQL query and returns the result.
 ### Set Guild Type Command
 
 Sets the Guild Type of the server the command was ran in, if no arguments was given the current Guild Type will be displayed instead.
-
-
 
 #### Usage
 
@@ -413,8 +383,6 @@ Sets the Guild Type of the server the command was ran in, if no arguments was gi
 
 Sets the status of the bot instance for all servers the bot is on, if no status is set the bot status will go back to cycling status from the config.
 
-
-
 #### Usage
 
     ;setstatus <game>
@@ -431,8 +399,6 @@ Sets the status of the bot instance for all servers the bot is on, if no status 
 
 Schedules a time the bot should be shutdown gracefully.
 
-
-
 #### Usage
 
     ;shutdown now
@@ -442,14 +408,11 @@ Schedules a time the bot should be shutdown gracefully.
     ;shutdown <time>
     -  Schedules a time the bot should be shutdown.
 
-
 <a name="UpdateCommand"></a>
 ### Update Command
 
 Schedule a time the bot should be automatically-updated, the bot will shutdown, update itself, and start back up again.
 This requires [avaire/watchdog](https://github.com/avaire/watchdog) to work, or that the `--internal-restart` flag was used when starting the bot, without it the bot will just shutdown.
-
-
 
 #### Usage
 
@@ -460,13 +423,10 @@ This requires [avaire/watchdog](https://github.com/avaire/watchdog) to work, or 
     ;update <time>
     -  Schedules a time the bot should be updated.
 
-
 <a name="VotePointsCommand"></a>
 ### Vote Points Command
 
 Allows a bot administrator to give or take vote points form a user by their ID, or by mentioning them.
-
-
 
 #### Usage
 
@@ -481,4 +441,3 @@ Allows a bot administrator to give or take vote points form a user by their ID, 
     -  Give Senither 50 vote points.
     ;vote-point take @Senither 99
     -  Take 99 vote points from Senither.
-
