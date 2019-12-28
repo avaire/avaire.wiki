@@ -30,7 +30,7 @@ Make sure that the following drive is shared with Docker. No need to run the com
 ![Shared Drives](https://msdnshared.blob.core.windows.net/media/2016/06/d4w-shared-drives.png)
 
 Make sure that all files are in one folder when following these steps!
-With powershell **(NO ADMIN)** execute the following commands. 
+With PowerShell **(NO ADMIN)** execute the following commands. 
 ```
 git clone https://github.com/avaire/watchdog
 cd watchdog/
@@ -44,7 +44,7 @@ Move-Item -Path .\con*.yml -Destination C:\wdavaire
 docker-compose up -d wdavaire
 docker-compose logs -f
 ```
-The last command will show the logs of both the database and Watchdog. Use crtl + c to exit out of this.
+The last command will show the logs of both the database and Watchdog. Use ctrl + c to exit out of this.
 
 <a name="avaire-watchdog-linux"></a>
 ### Linux
@@ -91,7 +91,7 @@ The last command will show the logs of both the database and Watchdog. You will 
 ## AvaIre
 The following sub chapters will explain how to build AvaIre with Docker-Compose.
 The Watchdog is the recommended choice to host on Docker, as it will automatically update the AvaIre.jar file when a new update is available.
-The AvaIre methode would only be able to update if the image is rebuilded everytime `git pull` is ommitted.
+The AvaIre method would only be able to update if the image is rebuilt every time `git pull` is omitted.
 
 <a name="avaire-windows"></a>
 ### Windows
@@ -99,7 +99,7 @@ Make sure that the following drive is shared with Docker. No need to run the com
 ![Shared Drives](https://msdnshared.blob.core.windows.net/media/2016/06/d4w-shared-drives.png)
 
 Make sure that all files are in one folder when following these steps!
-With powershell **(NO ADMIN)** execute the following commands. 
+With PowerShell **(NO ADMIN)** execute the following commands. 
 ```
 git clone https://github.com/avaire/watchdog
 cd watchdog/
@@ -113,7 +113,7 @@ Move-Item -Path .\con*.yml -Destination C:\avaire
 docker-compose up -d avaire
 docker-compose logs -f
 ```
-The last command will show the logs of both the database and Watchdog. Use crtl + c to exit out of this.
+The last command will show the logs of both the database and Watchdog. Use ctrl + c to exit out of this.
 
 <a name="avaire-linux"></a>
 ### Linux
@@ -159,11 +159,11 @@ The last command will show the logs of both the database and Watchdog. You will 
 
 <a name="common-commands"></a>
 ## Note
-The following chapter explains some common commands users use when deploying with Docker. Also some additional information that might come in handy.
-The /wdavaire and /avaire are symbolic links that refer to a volume on MacOS and Linux.
+The following chapter explains some common commands users use when deploying with Docker. Also, some additional information that might come in handy.
+The /wdavaire and /avaire are symbolic links that refer to a volume on macOS and Linux.
 The C:\wdavaire and C:\avaire are directly attached volumes on Windows.
 
-The volume is made by composer so that the files are accessable by the user and the container.
+The volume is made by composer so that the files are accessible by the user and the container.
 In here, you can find all the files AvaIre (Watchdog) uses and creates.
 
 If you would need to edit the config.yml, you will find it by going to the above volume of your platform.
