@@ -17,7 +17,7 @@
 - Correctely filled out config.yml and constants.yml.
 - Terminal/PowerShell access.
 - Optional, sudo/admin on Linux/MacOS rights to make the symbolic link (easier navigation).
-- Optional, git to clone the repo of AvaIre or Watchdog (easier then using u
+- Optional, git to clone the repo of AvaIre or Watchdog (easier then downloading the zip, and unzipping it).
 
 <a name="avaire-watchdog"></a>
 ## AvaIre Watchdog
