@@ -13,7 +13,7 @@
 <a name="prerequisites"></a>
 ## Prerequisites
 - [Docker Engine](https://docs.docker.com/install/linux/docker-ce/ubuntu/) 18.06 or higher is needed.
-- [docker Compose](https://docs.docker.com/compose/install/) 1.23.0 or higher is needed.
+- [Docker Compose](https://docs.docker.com/compose/install/) 1.23.0 or higher is needed.
 - Correctely filled out config.yml and constants.yml.
 - Terminal/PowerShell access.
 - Optional, sudo/admin on Linux/MacOS rights to make the symbolic link (easier navigation).
