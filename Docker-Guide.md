@@ -14,7 +14,7 @@
 ## Prerequisites
 - [Docker Engine](https://docs.docker.com/install/linux/docker-ce/ubuntu/) 18.06 or higher is needed.
 - [Docker Compose](https://docs.docker.com/compose/install/) 1.23.0 or higher is needed.
-- Correctely filled out config.yml and constants.yml.
+- Correctly filled out config.yml and constants.yml.
 - Terminal/PowerShell access.
 - Optional, sudo/admin on Linux/MacOS rights to make the symbolic link (easier navigation).
 - Optional, git to clone the repo of AvaIre or Watchdog (easier then downloading the zip, and unzipping it).
@@ -101,7 +101,7 @@ Make sure that the following drive is shared with Docker. No need to run the com
 Make sure that all files are in one folder when following these steps!
 With PowerShell **(NO ADMIN)** execute the following commands. 
 ```
-git clone https://github.com/avaire/watchdog
+git clone https://github.com/avaire/avaire
 cd watchdog/
 ```
 Add the config.yml and constants.yml files if you haven't already.
