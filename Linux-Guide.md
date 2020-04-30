@@ -2,9 +2,9 @@
     - [Linux Server](#server)
     - [Software](#software)
 - [Installing Requirements](#install-requirements)
-    - [Java 10](#install-java)
-    - [Gradle - Build](#install-gradle)
-    - [Git - Source Control](#install-git)
+    - [Java](#install-java)
+    - [Gradle](#install-gradle)
+    - [Git](#install-git)
 - [MySQL](#install-mysql)
 - [Installing Ava](#install-ava)
 - [Configuration of Ava](#configuration)
@@ -59,30 +59,31 @@ Start by logging into your server via your SSH client, we will be using [SDKMAN!
 <a name="install-java"></a>
 ### Installing Java
 
-We'll be using Java 10 to run Ava, if you don't already have Java installed, you can install it easily using [SDKMAN!](https://sdkman.io/), first check what versions of Java is available.
+If you don't already have Java installed, you can install it easily using [SDKMAN!](https://sdkman.io/), first check what versions of Java are available.
 
     sdk list java
 
 Then pick a version you'd like to use, and install it with.
 
     sdk install java <version>
+> Confirmed working so far: 10.0.2 zulu
 
-> If you already have Java installed using the OpenJDK, you can uninstall that first by using.
-```
-apt remove java*
-apt autoremove
-```
+If you already have Java installed using OpenJDK, you can uninstall that first by using.
+
+    apt remove java*
+    apt autoremove
 
 <a name="install-gradle"></a>
 ### Installing Gradle
 
-We'll be using Gradle 4.7 to build and compile Ava, if you don't already have Gradle installed, you can install it easily using [SDKMAN!](https://sdkman.io/), first check what versions of Java is available.
+If you don't already have Gradle installed, you can install it easily using [SDKMAN!](https://sdkman.io/), first check what versions of gradle are available.
 
     sdk list gradle
 
-Then Gradle itself:
+Then pick a version you'd like to use, and install it with.
 
     sdk install gradle <version>
+> Confirmed working so far: 4.7
 
 <a name="install-git"></a>
 ### Installing Git (Optional)
