@@ -122,6 +122,7 @@ Now that the database is in order you'll need to put your Discord Bot Applicatio
  1. Start by heading to [discordapp.com/developers/applications](https://discordapp.com/developers/applications/me), once you're there you can create a new application, you can name it whatever you want and give it a fancy picture and description if you want to, once you're done click **Create App**.
  2. Your application should now have been created, next click on the **Create a Bot User** button, this will convert the application to a bot user application.
  3. Now that you have a user bot application you can get your bot token under the **App Bot User** section.
+ 4. Make sure in the bot menu that you enable both the privileged gateway intents or the bot will not work. The 2 intents required are the presence and server members intent.
 
 > If you want other people to be able to invite the bot you must check the **Public Bot** options under your **App Bot User** application settings, if you don't do that you will be the only one that can invite the bot to servers.
 
